@@ -1,0 +1,24 @@
+# Quartus generated/build artifacts
+db/
+incremental_db/
+work/
+output_files/
+*.qws
+*.rpt
+*.summary
+*.smsg
+*.done
+*.jdi
+*.sld
+*.sof
+*.pin
+
+# ModelSim simulation artifacts
+sim/*.wlf
+sim/modelsim.ini
+transcript
+
+# OS / editor junk
+Thumbs.db
+.DS_Store
+*.swp
